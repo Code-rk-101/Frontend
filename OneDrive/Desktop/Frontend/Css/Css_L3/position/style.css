@@ -1,0 +1,67 @@
+*
+{
+    margin: 0px;
+    padding: 0px;}
+div
+{
+    height: 200px;
+    width: 200px;
+    border: 2px solid black;
+    display: inline-block;
+    margin: 20px;
+    margin-top: 0px;
+}
+#box1
+{
+    position: static;
+    background-color: lightblue;
+
+    top: 50px; /* This will not affect the box as static does not use top, left, etc. */
+}
+#box2
+{
+    position: relative;
+    background-color: lightgreen;
+
+    top: 40px;  
+}
+#box3
+{   
+    position: absolute;
+    background-color: lightpink;;
+
+}
+#box5
+{
+    position: absolute;
+    background-color: lightcoral;
+
+    height: 50px;
+    width: 50px;
+
+    top: 70px;
+    left: 50px;
+}
+#box4
+{
+    position: fixed;
+    background-color: lightgoldenrodyellow;
+
+    width: 100vw;
+    height: 50px;
+    margin: 0px;
+    top: 0px;
+    z-index: 1;
+   
+}
+
+#box6
+{
+    position: sticky;
+    background-color: lightgray;
+
+    top: 0px;
+    height: 30px;
+    width: 100px;
+    z-index: 2;
+}

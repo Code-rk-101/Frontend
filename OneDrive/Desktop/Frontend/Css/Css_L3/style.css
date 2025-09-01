@@ -1,0 +1,14 @@
+#box1
+{
+    width: 100vw;
+    height: 100vh;
+    background-color: red;
+    font-size: 30px;
+}
+#box2
+{
+    width: 50vw;
+    height: 50vh;
+    background-color: rgb(60, 152, 58);
+    font-size: 2em;
+}

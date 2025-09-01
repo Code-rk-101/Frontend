@@ -1,0 +1,105 @@
+*
+{
+    margin: 0px;
+    padding: 0px;
+}
+
+#heading
+{
+    color: whitesmoke;
+    background-color: #006E90;
+    height: 70px;
+
+    text-align: center;
+    font-size: 40px;
+    line-height: 70px;
+
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+.container
+{
+    height: 350px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+}
+
+.choices
+{
+    height: 150px;
+    width: 150px;
+
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.choices:hover
+{
+    background-color: black;
+}
+
+img
+{
+    height: 140px;
+    width: 140px;
+
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    object-fit: cover;
+}
+
+.scorecard
+{
+    /* background-color: azure; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 70px;
+
+    font-size: 35px;
+}
+.user-score-section
+{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.score
+{
+    font-size: 80px;
+}
+
+.comp-score-section
+{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.message-section
+{
+    font-size: 60px;
+    
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#msg-div
+{
+    background-color: #F2F4F3;
+
+    width: fit-content;
+    padding: 10px;
+    margin: 40px;
+}

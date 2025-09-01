@@ -1,0 +1,128 @@
+*
+{
+    margin: 0px;
+    padding: 0px;
+    text-align: center;
+}
+
+#container
+{
+    width: 100% ;;
+    height: 500px;
+    background-color: white;
+    border: 2px solid black;
+
+    position: fixed;
+    top: 150px;
+    
+
+    display: flex;
+    justify-content: space-evenly;
+
+    flex-wrap: wrap;
+    align-content: space-evenly;
+}
+
+.items
+{
+    width: 100px;
+    height: 100px;
+    border: 1px solid black;
+}
+
+#box1
+{
+   background-color: lightgreen;
+   align-self: flex-end;
+}
+#box2
+{
+   background-color: lightcoral;
+   align-self: flex-start;
+}
+#box3
+{
+   background-color: lightgoldenrodyellow;
+   height: 300px;
+}
+#box4
+{
+   background-color: lightpink;
+   flex-grow: 2;
+}
+#box5
+{
+   background-color: lightblue;
+   flex-grow: 5;
+}
+#box6
+{
+   background-color: lightgray;
+   flex-grow: 7;
+}
+#box7
+{
+   background-color: lightcyan;
+}
+#box8
+{
+   background-color: lightseagreen;
+}
+#box9
+{
+   background-color: lightsteelblue;
+}
+
+
+#box10
+{
+   background-color: lightyellow;
+}
+#box11
+{
+   background-color: lightcoral;
+}
+#box12
+{
+   background-color: lightgreen;
+}
+#box13
+{
+   background-color: lightpink;
+}
+#box14
+{
+   background-color: lightblue;
+}
+#box15
+{
+   background-color: lightgray;
+}
+#box16
+{
+   background-color: lightcyan;
+}
+#box17
+{
+   background-color: lightseagreen;
+}
+#box18
+{
+   background-color: lightsteelblue;
+}       
+#box19
+{
+   background-color: lightyellow;
+}
+#box20
+{
+   background-color: lightcoral;
+}
+#box21
+{
+   background-color: lightgreen;
+}
+#box22
+{
+   background-color: lightpink;
+}

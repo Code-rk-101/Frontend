@@ -1,0 +1,95 @@
+*
+{
+    margin: 0px;
+    padding: 0px;
+}
+
+body
+{
+    background-color: #3E4E50;
+    text-align: center;
+     /*  */
+}
+#name
+{
+    font-size: 12vh;
+    color: whitesmoke;
+}
+#continer
+{
+    height: 75vh;
+    width: 100vw;
+    /* margin-top: 5px; */
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#game
+{
+    height: 70vmin;
+    width: 70vmin;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+.box
+{
+    height: 20vmin;
+    width: 20vmin;
+
+    border: 1px solid black;
+    background-color: #F2AA7E;
+    border-radius: 10%;
+
+    font-size: 10vmin;
+    color: #fff;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.5);
+}
+/* ------------------------------------------------------------------------------- */
+
+#controls
+{
+    display: flex;
+    
+    justify-content: center;
+    align-items: center;
+    gap: 25px;
+}
+#reset-btn
+{
+    width: 20vmin;
+    height: 5vmin;
+    border-radius: 2vmin;
+    background-color:#AEFFD8 ;
+}
+.hide
+{
+    display: none;
+}
+.message
+{
+    height: 100vh;
+    /* text-align: center; */
+    color: white;
+    font-size: 15vh;
+
+    /* display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column; */
+}
+
+#new-btn
+{
+    width: 20vmin;
+    height: 5vmin;
+    border-radius: 2vmin;
+    background-color:#AEFFD8 ;
+}

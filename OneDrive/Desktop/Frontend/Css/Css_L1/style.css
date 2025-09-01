@@ -1,0 +1,18 @@
+h1
+{
+    color: rgb(231, 25, 25);
+}
+body
+{
+    background-color: black;
+}
+
+p
+{
+    color: aliceblue;
+}
+button
+{
+    color: whitesmoke;
+    background-color: gray; 
+}

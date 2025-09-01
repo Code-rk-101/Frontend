@@ -1,0 +1,29 @@
+*
+{
+    margin: 0px;
+    padding: 0px;
+}
+
+div
+{
+    width: 100px;
+    height: 100px;
+    background-color: aquamarine;
+    border: 2px solid black;
+    border-radius: 20%;
+
+    position: absolute;
+    left: 200px;
+    top: 200px;
+
+    transition: all 2s ease-in 0s;
+
+}
+div:hover
+{
+    background-color: khaki;
+    transform: rotate(360deg) scale(1.5);
+    box-shadow: 0px 0px 20px black;
+    left: 400px;
+   
+}

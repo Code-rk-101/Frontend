@@ -1,0 +1,29 @@
+*
+{
+    margin: 0px;
+    padding: 0px;
+}
+div
+{
+    width: 70px;
+    height: 400px;
+    background-color: rgb(231, 66, 66);
+    text-align: center;
+    color: whitesmoke;
+    text-transform: uppercase;
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 20px;
+    font-weight: bold;
+    
+
+    position: fixed;
+    right: 0px;
+    top: 100px;
+
+    border: 2px solid black;
+    border-radius: 10px;
+
+    background-image: url("https://wallpapercave.com/wp/wp2174048.jpg");
+    background-size: cover;
+    background-position: center;
+}

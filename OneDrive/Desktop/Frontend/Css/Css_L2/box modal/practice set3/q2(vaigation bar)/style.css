@@ -1,0 +1,42 @@
+*
+{
+    margin: 0px;
+    padding: 0px;
+
+    color: white;
+}
+
+a
+{
+    text-decoration: none;
+    margin-right: 200px;
+    margin-top: 10px;
+}
+
+#navbar
+{
+    height: 60px;
+    background-color: #0f1111;
+}
+
+button
+{
+    background-color: #f08804;
+    padding: 5px;
+    border-radius: 5px;
+}
+
+#logo
+{
+    color: #f08804;
+    font-size: 25px;
+
+}
+
+input
+{
+    border-radius: 5px;
+    padding: 5px;
+    margin-top: 10px;
+    margin-left: 100px;
+}

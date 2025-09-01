@@ -1,0 +1,574 @@
+*
+{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+.navbar
+{
+    width: 100%;
+    height: 60px;
+    background-color: #0f1111;
+    position: fixed;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    z-index: 10;
+}
+
+
+/* box1--------------------------------------------- */
+.logo
+{
+    width: 114px;
+    height: 50px;
+    margin-left: 1px;
+    padding: 1px 8px 0px 6px;
+    background-image: url("https://static.vecteezy.com/system/resources/previews/021/671/849/large_2x/amazon-logo-transparent-free-png.png");
+    background-size: cover;
+    background-position: center;
+}
+
+.border
+{
+    border: 2px solid transparent;
+}
+.border:hover
+{
+    border: 2px solid whitesmoke;
+    border-radius: 2px;
+}
+
+/* box 2 --------------------------------------------  */ 
+
+.nav-address
+{
+    width: 89px;
+    height: 55px;
+    margin: 5px 2px 5px 0px;
+    padding: 9px 9px;
+
+    color: white;
+
+
+}
+.location-icon
+{
+    display: flex;
+    align-items: center;
+}
+#deliver-to
+{
+    color: #cccccc;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 0.75rem;
+    margin-left: 15px;
+}
+#India
+{
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 1.05rem;
+    font-weight: bold;
+    margin-left: 3px;
+    margin-top: 0px;
+}
+
+/* box 3----------------------------------------------- */
+.nav-search
+{
+    width: 800px;
+    height: 43.2px;
+    margin: 0px 10px 0px 10px;
+    /* padding: 10px 4px 10px 3px; */
+    border: 2px solid transparent;
+    border-radius: 5px;
+
+    display: flex; 
+    justify-content: space-evenly;
+    background-color: transparent;
+    /* z-index: 2; */
+}
+.nav-search:hover
+{
+    border: 2px solid orange;
+    border-radius: 5px;
+}
+
+#search-select
+{
+    width: 56px;
+    height: 40px;
+    margin: 0px;
+    padding-left: 5px;
+    border-bottom-left-radius: 4px;
+    border-top-left-radius: 4px;
+    border: 1px solid #cdcdcd;
+    /* border-right: none; */
+    background-color: #f4f1f1;
+
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+#search-input
+{
+    width: 100%;
+    height: 40px;
+    margin: 0px;
+    padding-left: 10px;
+    background-color: #FFFFFF;
+    color: #0f1111;
+
+    font-size: 1rem;
+    font-weight: 500;
+
+    /* border-bottom-right-radius: 4px;
+    border-top-right-radius: 4px; */
+    border: none;
+
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.search-icon
+{
+   width: 45px;
+    height: 40px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    font-size: 1.2rem;
+    background-color: #febd68;
+    color: #0f1111;
+
+    border-bottom-right-radius: 4px;
+    border-top-right-radius: 4px;
+    border: none;
+}
+
+/* box 4 ----------------------------------------------- */
+
+.nav-lan
+{
+    width: 80px;
+    height: 50px;
+    margin: 0px;
+    padding: 0px 6px 10px 7px;
+
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+    color: white;
+}
+
+.flag-icon
+{
+    width: 25px;
+    height: 16px;
+
+    background-image: url("https://th.bing.com/th/id/OIP.QT_ueVnnY-c8bJH5H139dwHaE5?w=243&h=180&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3");
+    background-size: cover;
+    background-position: center;
+    margin: 0px 5px 0px 0px;
+    padding: 0px 0px 13px 0px;
+    color: #cccccc;
+}
+#language
+{
+    background-color: transparent;
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 1rem;
+    font-weight: bold;
+    border: none;
+}
+.dropdown-icon
+{
+    width: 15px;
+    height: 15px;
+    margin: 7px 0px 2px 5px;
+    color: #cccccc;
+    font-size: 0.8rem;
+}
+
+/* box 5 ----------------------------------------------- */
+
+.nav-signin
+{
+    width: 120px;
+    height: 50px;
+    margin: 0px 10px 0px 10px;
+    padding: 5px 4px 8px 9px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-center;
+    color: white;;
+}
+
+.same1
+{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 0.75rem;
+    font-weight: normal;
+    /* color: #cccccc; */
+
+}
+
+.same2
+{
+    font-family: 'arial', Helvetica, sans-serif;
+    font-size: 0.85rem;
+    color: white;
+    font-weight: 700;
+}
+
+/* box6----------------------------------------- */
+
+.nav-orders
+{
+    width: 76px;
+    height: 50px;
+    margin: 0px 1px 0px 0px;
+    padding: 3px 4px 6px 7px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: white;
+}
+
+/* box 7-------------------------------------- */
+.nav-cart
+{
+    width: 90px;
+    height: 50px;
+    margin: 0px 10px 0px 10px;
+    padding: 10px;
+
+    display: flex;
+    /* flex-direction: column; */
+    justify-content: center;
+    align-items: center;
+    color: white;
+}
+
+.cart-icon
+{
+    font-size: 35px;
+    margin: 0px 5px 0px 0px;
+    /* padding: 5px; */
+}
+.cart-text
+{
+    font-size: 1rem;
+    font-weight: 700;
+
+}
+
+/* panel-------------------------------------------------------------- */
+
+.panel
+{
+    width: 100%;
+    height: 40px;
+    background-color: #222f3d;
+    position: fixed;
+    z-index: 10;
+    top: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+
+    color: white;
+}
+
+#menu
+{
+    width: 60px;
+    height: 35px;
+    font-size: 1.1rem;
+    display: flex;
+    align-items: center;
+    padding: 10px;
+}
+.same3
+{
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    margin: 5px;
+    font-weight: 500;
+    font-size: 0.8rem;
+}
+
+#panel-options
+{
+    width: 100%;
+    height: 40px;
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-start;
+    align-items: center;
+
+    margin: 10px;
+}
+#panel-options p
+{
+    height: 40px;
+    margin: 0px 15px 0px 15px;
+    padding: 5px;
+     display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 14px;
+}
+
+#panel-offers
+{
+    width: 250px;
+    height: 40px;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+
+    font-family: Arial, Helvetica, sans-serif;
+    padding: 5px;
+    margin: 10px;
+}
+
+/* hero section------------------------------------------------------ */
+
+.hero-secton
+{
+    width: 100%;
+    height: 600px;
+    position: relative;
+    top: 100px;
+    background-image: url("https://m.media-amazon.com/images/I/81hIlE5xocL._SX3000_.jpg");
+    background-size: cover;
+    background-position: center;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.fade-img::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 50%; /* Controls how much of the image fades */
+  background: linear-gradient(to bottom, rgba(255, 255, 255, 0) 0%, rgba(255, 255, 255, 1) 100%);
+  pointer-events: none;
+}
+
+#hero-message
+{
+    background-color: whitesmoke;
+    width: 97.5%;
+    height: 40px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    position: absolute;
+    top: 40%;
+
+    
+    font-size: 0.85rem;
+    font-family: Arial, Helvetica, sans-serif;
+
+}
+#hero-message a
+{
+    text-decoration: none;
+    color: #007185;
+}
+
+#background
+{
+    width: 100%;
+    height: 1130px; ;
+}
+
+/* shop--------------------------------------------------------------- */
+
+.shop-section
+{
+    width: 100%;
+    height: max-content;
+    
+    background-color: #e2e7e6;
+    position: absolute;
+    top: 400px;
+    z-index: 5;
+
+    display: flex;
+    justify-content: space-evenly;
+    align-items: flex-start;
+    flex-wrap: wrap;
+
+}
+.fade-from-top {
+  height: max-content; /* Adjust as needed */
+  background: linear-gradient(to bottom, rgba(226, 231, 230, 0), #e2e7e6);
+}
+
+.box
+{
+    width: 355px;
+    height: 420px;
+    /* border: 2px solid black; */
+    background-color: white;
+    padding-left: 20px;
+    padding-top: 15px;
+
+    margin-bottom: 20px;
+}
+
+.box h2
+{
+    height: 27px;
+    font-size: 1.3rem;
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 10px;
+}
+.box-img
+{
+    width: 310px;
+    height: 300px;
+    /* border: 2px solid black; */
+    margin-bottom: 20px;
+}
+.box a
+{
+    text-decoration: none;
+    color: #007185;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 0.85rem;
+}
+
+.box1
+{
+    background-image: url(https://images-na.ssl-images-amazon.com/images/G/01/AmazonExports/Events/2024/Stores-Gaming/FinalGraphics/Fuji_Gaming_store_Dashboard_card_1x_EN._SY304_CB564799420_.jpg);
+    background-size: cover;
+    background-position: center;
+}
+
+.box2
+{
+    background-image: url(https://images-eu.ssl-images-amazon.com/images/G/31/IN-Events/Shankhadip/PrimeDay25/PD25_PC_CC_1x._SY304_CB791462669_.jpg);
+    background-size: cover;
+    background-position: center;
+}
+
+.box3
+{
+    background-image: url(https://images-eu.ssl-images-amazon.com/images/G/31/img19/OOC/Gateway/2025/PC_CC_379x304._SY304_CB789699943_.jpg);
+    background-size: cover;
+    background-position: center;
+}
+
+/* footer------------------------------------------------------------- */
+
+footer
+{
+    height: 500px;
+}
+.footer-panel1
+{
+    height: 50px;
+    width: 100%;
+    background-color: #37475a;
+    color: whitesmoke;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.footer-panel2
+{
+    width: 100%;
+    height: 100%;
+    background-color: #222f3d;
+    padding: 50px;
+
+    display: flex;
+    justify-content: space-evenly;
+    align-items: flex-start;
+
+}
+
+.footer-panel2-section
+{
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    
+    line-height: 30px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+
+    font-size: 1rem;
+
+}
+.footer-panel2-section a
+{   
+    color: #dddddd ;
+    font-size: 0.9rem;
+    text-decoration: none;
+    font-weight: 540;
+
+}
+
+.footer-panel3
+{
+    height: 70px;
+    width: 100%;
+    border-top: 0.5px solid rgb(104, 103, 103);
+    background-color: #222f3d;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.footer-panel4
+{
+    width: 100%;
+    height: 100px;
+    background-color: #0f1111;
+    color: #bab7b7;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    font-size: 0.8rem;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 400;
+}
+.footer-panel4 a
+{
+    text-decoration: none;
+    color: #bab7b7;
+    margin: 10px;
+}
+
+.copyright
+{
+    margin-top: 10px;
+}
